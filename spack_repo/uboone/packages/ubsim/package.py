@@ -13,6 +13,7 @@ class Ubsim(CMakePackage, FnalGithubPackage):
     license("Apache-2.0")
 
     version("develop", branch="develop")
+    version("11.02.01", sha256="7abb15d65ebc924b63e1d2b4760a6b02accfd5433ea72e97d59c488c2a246f85")
     version("11.00.00", sha256="b80cdfee677f0c14e9c62c8637cc57c6d326e7fc67ea8d5be2b3e63668f2e6a4")
     version("10.32.00", sha256="96c7088f0b801859f47af1065be0906278b256b9612782fd6a4368e6fdac1201")
     version("10.27.00", sha256="44cd6da65ea5dd4a97af386ced7b832db606f5d82d84c150618dd38e73f5ae49")

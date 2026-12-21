@@ -13,6 +13,7 @@ class Ubcrt(CMakePackage, FnalGithubPackage):
     license("Apache-2.0")
 
     version("develop", branch="develop")
+    version("11.02.01", sha256="7cbeea96e6c6f4e98c1962d69b92ca7b69509b70f6fcdb15396ce1ed269a5d71")
     version("11.00.00", sha256="57ebbe3e813b146ade447526aa87226547089641d8b72e3c239592c0c54cb7eb")
     version("10.32.00", sha256="49152cec3019537f1caa452cfadaa1be6e6821bb2f1066f1f342fc3bffecd5fe")
     version("10.27.00", sha256="050f994238a45b2253cabb6ad445aa72b48014c1bdad0f633f2892dd11bb30e1")

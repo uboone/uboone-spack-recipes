@@ -24,7 +24,7 @@ class Ubdl(Package):
     depends_on("root", type=("build", "link", "run"))
     depends_on("boost", type=("build", "link", "run"))
     depends_on("eigen", type=("build", "link", "run"))
-    depends_on("opencv", type=("build", "link", "run"))
+    depends_on("opencv@:3+imgcodecs+imgproc", type=("build", "link", "run"))
     depends_on("vdt", type=("build", "link", "run"))
     depends_on("nlohmann-json", type=("build", "link", "run"))
     depends_on("py-torch", type=("build", "run"))

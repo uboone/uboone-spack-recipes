@@ -16,8 +16,8 @@ class UboonePhotonPropagation(Package):
 
     def setup_build_environment(self, env):
         print("Setting up uboone_photon_propagation build environment.", file=sys.stderr)
-        prefix = Prefix(self.build_directory)
-        env.prepend_path("FW_SEARCH_PATH", prefix)
+        #prefix = Prefix(self.build_directory)
+        #env.prepend_path("FW_SEARCH_PATH", prefix)
 
         env.prune_duplicate_paths("FW_SEARCH_PATH")
 

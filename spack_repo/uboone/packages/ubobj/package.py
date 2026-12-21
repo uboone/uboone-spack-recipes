@@ -13,6 +13,7 @@ class Ubobj(CMakePackage, FnalGithubPackage):
     license("Apache-2.0")
 
     version("develop", branch="develop")
+    version("11.01.00", sha256="484b6018a6ed6eb3c8a1a079f3f041f83cf151a24ee29ea1edf1c4bd8d8e06c7")
     version("11.00.00", sha256="d30ce727d0fbab07b49ab9a663b21b8f5057509121cfc139d84f3dde20e24718")
     version("10.30.00", sha256="38c5f5badb1a48e000f716f98830d6b4b5c6b32c0aee1470b9b84b6e50bdfc3f")
     version("10.26.00", sha256="f1d5adb4a1deea55c2343681190bb64b3d83188d4de62e96219dd9209f47300c")

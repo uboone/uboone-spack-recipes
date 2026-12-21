@@ -34,6 +34,7 @@ class Uboonecode(CMakePackage, FnalGithubPackage):
     license("Apache-2.0")
 
     version("develop", branch="develop")
+    version("11.02.01", sha256="43552c888f7aea5c99cd1c654839dc7c65adb36d2c4626268c439684e739c493")
     version("11.00.00", sha256="a2dd76d37cbf113ce8c89dcb075bd5aa666cb3f7f6d50cab32374d989cac94d0")
     version("10.32.00", sha256="9cc1fe8546a1971411c90cb6bb54556a453d00b253f1891ba724685671bab5e9")
     version("10.27.00", sha256="fc228d6dc4830e0ec93b082889acf907d1884581671fd491a9c269a439baebb8")

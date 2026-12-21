@@ -13,6 +13,7 @@ class Ubcv(CMakePackage, FnalGithubPackage):
     license("Apache-2.0")
 
     version("develop", branch="develop")
+    version("11.02.01", sha256="c1386695586a3da132fd321701cdc5c0828a145abc37dcf3d955c80f5a392249")
     version("11.00.00", sha256="a1dc7a8743d2d4c06c512d030db4725f46629304f61ac7ed6422814e3af35515")
     version("10.32.00", sha256="ab8a8c6b3016fb909cd96433eff4959e725b7ffc80dc8c0ca4980f679d842ccb")
     version("10.27.00", sha256="dc99dc0a41ca699f02a1ec5da34d3da7b81c5b361a92409bc6a2209a6f2d8beb")
