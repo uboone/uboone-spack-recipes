@@ -46,6 +46,7 @@ class Ubevt(CMakePackage, FnalGithubPackage):
     depends_on("lardataalg", type=("build", "link", "run"))
     depends_on("lardataobj", type=("build", "link", "run"))
     depends_on("larevt", type=("build", "link", "run"))
+    depends_on("lareventdisplay", type=("build", "link", "run"))
     depends_on("messagefacility", type=("build", "link", "run"))
     depends_on("nurandom", type=("build", "link", "run"))
     depends_on("root", type=("build", "link", "run"))
